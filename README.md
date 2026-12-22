@@ -15,7 +15,8 @@ The source for [ranjan.ca](https://ranjan.ca), written in plain HTML and CSS wit
 │   │   ├── typography.css  Text and link styles
 │   │   └── layout.css      Page width and spacing
 │   ├── fonts/            STIX Two Text and its license
-│   └── icons/            Browser tab icon
+│   ├── icons/            Browser tab and home screen icons
+│   └── images/           Logo
 ├── CNAME                 Custom domain
 ├── robots.txt
 └── sitemap.xml
