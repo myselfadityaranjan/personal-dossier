@@ -1,0 +1,60 @@
+html {
+  font: 400 1.0625rem/1.5 "STIX Two Text", "Times New Roman", Times, serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+h1 {
+  margin: 0 0 0.85em;
+  font-size: 1.3em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0 0 0.9em;
+  text-wrap: pretty;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+ol {
+  margin: -0.5em 0 1.2em;
+  padding-left: 0.98em;
+}
+
+li {
+  margin: 0.12em 0;
+  padding-left: 0.25em;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--link-line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  white-space: nowrap;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+/* Short laptop screens */
+@media (min-width: 48em) and (max-height: 46em) {
+  html {
+    font-size: 1rem;
+    line-height: 1.42;
+  }
+}
+
+/* Phones */
+@media (max-width: 30em) {
+  html {
+    font-size: 1rem;
+  }
+}
