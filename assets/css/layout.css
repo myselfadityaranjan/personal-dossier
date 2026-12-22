@@ -1,5 +1,5 @@
 body {
-  max-width: 52em;
+  max-width: 42em;
   margin: 0 auto;
   padding: clamp(1.5rem, 8vh, 6rem) 1.5rem clamp(1.5rem, 6vh, 5rem);
 }
@@ -20,9 +20,17 @@ body {
   border: 1px solid var(--link);
 }
 
-/* Short laptop screens */
-@media (min-width: 48em) and (max-height: 46em) {
+/* Laptop screens */
+@media (min-width: 48em) and (max-height: 49.5em) {
   body {
-    padding-block: 2.25rem 1.5rem;
+    max-width: 44em;
+    padding-block: 1.75rem 1rem;
+  }
+}
+
+/* Small laptop screens */
+@media (min-width: 48em) and (max-height: 43.75em) {
+  body {
+    max-width: 46em;
   }
 }
