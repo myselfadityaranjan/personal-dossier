@@ -46,32 +46,32 @@
 html {
   background: var(--paper);
   color: var(--ink);
-  font: 400 1.1875rem/1.62 "STIX Two Text", "Times New Roman", Times, serif;
+  font: 400 1.0625rem/1.5 "STIX Two Text", "Times New Roman", Times, serif;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
 body {
-  max-width: 31em;
+  max-width: 44em;
   margin: 0 auto;
-  padding: clamp(3.5rem, 14vh, 8.5rem) 1.5rem clamp(4rem, 14vh, 8.5rem);
+  padding: clamp(1.5rem, 8vh, 6rem) 1.5rem clamp(1.5rem, 6vh, 5rem);
 }
 
 h1 {
-  margin: 0 0 1.7em;
-  font-size: 1.32em;
+  margin: 0 0 0.85em;
+  font-size: 1.3em;
   font-weight: 600;
   line-height: 1.25;
 }
 p {
-  margin: 0 0 1.35em;
+  margin: 0 0 0.9em;
   text-wrap: pretty;
 }
 ol {
-  margin: -0.65em 0 2.2em;
+  margin: -0.5em 0 1.2em;
   padding-left: 0.98em;
 }
 li {
-  margin: 0.3em 0;
+  margin: 0.12em 0;
   padding-left: 0.25em;
 }
 p:last-child {
@@ -91,9 +91,18 @@ a:focus-visible {
   text-decoration-color: currentColor;
 }
 
+@media (min-width: 48em) and (max-height: 46em) {
+  html {
+    font-size: 1rem;
+    line-height: 1.42;
+  }
+  body {
+    padding-block: 2.25rem 1.5rem;
+  }
+}
 @media (max-width: 30em) {
   html {
-    font-size: 1.125rem;
+    font-size: 1rem;
   }
 }
 </style>
