@@ -1,19 +1,9 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: only light;
   --paper: #fdfdfc;
   --ink: #1a1a1a;
   --link: #8C000F;
   --link-line: rgb(140 0 15 / 0.4);
-}
-
-/* A lighter tint of the link color keeps it readable on the dark background. */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #141414;
-    --ink: #e6e6e3;
-    --link: #E0606F;
-    --link-line: rgb(224 96 111 / 0.45);
-  }
 }
 
 html {

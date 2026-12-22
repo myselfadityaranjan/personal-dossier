@@ -11,7 +11,7 @@ The source for [ranjan.ca](https://ranjan.ca), written in plain HTML and CSS wit
 ├── assets/
 │   ├── css/
 │   │   ├── fonts.css       Font loading
-│   │   ├── theme.css       Light and dark colors
+│   │   ├── theme.css       Colors
 │   │   ├── typography.css  Text and link styles
 │   │   └── layout.css      Page width and spacing
 │   ├── fonts/            STIX Two Text and its license
