@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    text { fill: #1a1a1a; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6e6e3; }
+    }
+  </style>
+  <text x="16" y="27" font-family="Times New Roman, Times, serif" font-size="34" text-anchor="middle">A</text>
+</svg>
