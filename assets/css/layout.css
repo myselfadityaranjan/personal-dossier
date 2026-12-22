@@ -1,5 +1,5 @@
 body {
-  max-width: 48em;
+  max-width: 52em;
   margin: 0 auto;
   padding: clamp(1.5rem, 8vh, 6rem) 1.5rem clamp(1.5rem, 6vh, 5rem);
 }
