@@ -33,13 +33,15 @@
   color-scheme: light dark;
   --paper: #fdfdfc;
   --ink: #1a1a1a;
-  --line: rgb(26 26 26 / 0.38);
+  --link: #8C000F;
+  --link-line: rgb(140 0 15 / 0.4);
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #141414;
     --ink: #e6e6e3;
-    --line: rgb(230 230 227 / 0.42);
+    --link: #E0606F;
+    --link-line: rgb(224 96 111 / 0.45);
   }
 }
 
@@ -79,9 +81,9 @@ p:last-child {
 }
 
 a {
-  color: inherit;
+  color: var(--link);
   text-decoration: underline;
-  text-decoration-color: var(--line);
+  text-decoration-color: var(--link-line);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
   white-space: nowrap;
