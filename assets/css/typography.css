@@ -44,11 +44,18 @@ a:focus-visible {
   text-decoration-color: currentColor;
 }
 
-/* Short laptop screens */
-@media (min-width: 48em) and (max-height: 46em) {
+/* Shorter laptop screens */
+@media (min-width: 48em) and (max-height: 48.5em) {
   html {
     font-size: 1rem;
     line-height: 1.42;
+  }
+}
+
+/* Small laptop screens */
+@media (min-width: 48em) and (max-height: 44.5em) {
+  html {
+    font-size: 0.9375rem;
   }
 }
 
