@@ -14,7 +14,7 @@ The source for [ranjan.ca](https://ranjan.ca), written in plain HTML and CSS wit
 │   │   ├── theme.css       Colors
 │   │   ├── typography.css  Text and link styles
 │   │   └── layout.css      Page width and spacing
-│   ├── fonts/            Source Serif 4 and its license
+│   ├── fonts/            Cormorant Garamond and its license
 │   ├── icons/            Browser tab and home screen icons
 │   └── images/           Logo
 ├── CNAME                 Custom domain
@@ -36,4 +36,4 @@ GitHub Pages publishes every push to `main`.
 
 ## Font license
 
-[Source Serif 4](https://github.com/adobe-fonts/source-serif) is used under the [SIL Open Font License](assets/fonts/source-serif-4/OFL.txt).
+[Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond) is used under the [SIL Open Font License](assets/fonts/cormorant-garamond/OFL.txt).
