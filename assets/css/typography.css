@@ -18,6 +18,12 @@ h2 {
   line-height: inherit;
 }
 
+/* Latin heading, set to pair with the opening line */
+.motto {
+  margin-bottom: 0.9em;
+  font-weight: 400;
+}
+
 /* One blank line before every section after the first */
 h2:not(:first-of-type) {
   margin-top: 2.15em;
@@ -78,7 +84,8 @@ a:focus-visible {
 
   p,
   ul,
-  ol {
+  ol,
+  .motto {
     margin-bottom: 0.8em;
   }
 
