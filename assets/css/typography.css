@@ -1,5 +1,5 @@
 html {
-  font: 400 1.1875rem/1.3 "Spectral", Georgia, "Times New Roman", serif;
+  font: 400 1.0625rem/1.4 "Spectral", Georgia, "Times New Roman", serif;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -47,7 +47,7 @@ ul ul {
 
 ol {
   margin: 0 0 0.9em;
-  padding-left: 0.88em;
+  padding-left: 1em;
 }
 
 li {
@@ -72,8 +72,8 @@ a:focus-visible {
 /* Larger screens: scale with height so the page fits without scrolling */
 @media (min-width: 48em) {
   html {
-    font-size: clamp(0.9375rem, 2.3vh, 1.1875rem);
-    line-height: 1.25;
+    font-size: clamp(0.875rem, 2.1vh, 1.0625rem);
+    line-height: 1.35;
   }
 
   p,
@@ -94,6 +94,6 @@ a:focus-visible {
 /* Phones */
 @media (max-width: 30em) {
   html {
-    font-size: 1.125rem;
+    font-size: 1rem;
   }
 }

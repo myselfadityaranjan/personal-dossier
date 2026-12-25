@@ -23,7 +23,7 @@ body {
 /* Larger screens: give up outer space before text size */
 @media (min-width: 48em) {
   body {
-    max-width: 55em;
+    max-width: 61em;
     padding-block: clamp(1.25rem, 36vh - 262px, 6rem) clamp(0.75rem, 24vh - 174px, 5rem);
   }
 
