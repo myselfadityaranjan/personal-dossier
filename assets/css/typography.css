@@ -11,6 +11,13 @@ h1 {
   line-height: 1.25;
 }
 
+h2 {
+  margin: 0 0 0.4em;
+  font-size: 1em;
+  font-weight: 600;
+  line-height: inherit;
+}
+
 p {
   margin: 0 0 0.9em;
   text-wrap: pretty;
@@ -22,6 +29,15 @@ p:last-child {
 
 strong {
   font-weight: 600;
+}
+
+ul {
+  margin: 0 0 0.9em;
+  padding-left: 0.95em;
+}
+
+ul ul {
+  margin: 0;
 }
 
 ol {
