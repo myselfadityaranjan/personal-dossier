@@ -64,18 +64,25 @@ a:focus-visible {
   text-decoration-color: currentColor;
 }
 
-/* Laptop screens */
-@media (min-width: 48em) and (max-height: 49.5em) {
+/* Larger screens: scale with height so the page fits without scrolling */
+@media (min-width: 48em) {
   html {
-    font-size: 1.25rem;
-  }
-}
-
-/* Small laptop screens */
-@media (min-width: 48em) and (max-height: 43.75em) {
-  html {
-    font-size: 1.125rem;
+    font-size: clamp(1rem, 2.6vh, 1.3125rem);
     line-height: 1.25;
+  }
+
+  p,
+  ul,
+  ol {
+    margin-bottom: 0.8em;
+  }
+
+  h2 {
+    margin-bottom: 0.25em;
+  }
+
+  li {
+    margin: 0.08em 0;
   }
 }
 

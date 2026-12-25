@@ -20,17 +20,14 @@ body {
   border: 1px solid var(--link);
 }
 
-/* Laptop screens */
-@media (min-width: 48em) and (max-height: 49.5em) {
+/* Larger screens: give up outer space before text size */
+@media (min-width: 48em) {
   body {
     max-width: 44em;
-    padding-block: 1.75rem 1rem;
+    padding-block: clamp(1.25rem, 36vh - 262px, 6rem) clamp(0.75rem, 24vh - 174px, 5rem);
   }
-}
 
-/* Small laptop screens */
-@media (min-width: 48em) and (max-height: 43.75em) {
-  body {
-    max-width: 46em;
+  .masthead {
+    margin-bottom: 0.8em;
   }
 }
